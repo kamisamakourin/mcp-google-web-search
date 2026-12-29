@@ -1,5 +1,8 @@
 # MCP Google Web Search Server
 
+> [!WARNING]
+> **このリポジトリは開発を終了しました。** 検索に使うGoogle Custom Search JSON APIが2027年1月1日に提供終了するため、`google_search`は使えなくなります([公式の案内](https://developers.google.com/custom-search/v1/overview))。今後の更新や、ほかの検索APIへの対応は予定していません。
+
 Google検索とWebページ/PDF取得機能を提供するMCP（Model Context Protocol）サーバーです。
 
 ## 概要
